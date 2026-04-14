@@ -14,12 +14,12 @@ class Settings(BaseSettings):
     # Misma IP/instancia que la principal, solo cambia la BD
     db_sgc_name:      str = "SGC_HUDN"
 
-    # ── BD Aplicación (MySQL — hudn_pys) ──────────────────────────────────────
+    # ── BD Aplicación (MySQL — hudn_pys_dev) ──────────────────────────────────────
     db_app_host:  str = "127.0.0.1"
     db_app_port:  int = 3306
     db_app_user:  str = "root"
     db_app_pass:  str = ""
-    db_app_name:  str = "hudn_pys"
+    db_app_name:  str = "hudn_pys_dev"
 
     # ── JWT ───────────────────────────────────────────────────────────────────
     jwt_secret:       str = "hudn_secret_cambiar_en_produccion"

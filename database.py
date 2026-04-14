@@ -4,7 +4,7 @@ import asyncio
 import base64
 from config import settings
 
-_pool_app = None   # MySQL — hudn_pys
+_pool_app = None   # MySQL — hudn_pys_dev
 
 
 # ── Helpers SQL Server (síncrono en thread pool) ──────────────────────────────
@@ -98,7 +98,7 @@ async def get_firma_sgc(usunombre: str) -> str | None:
         return None
 
 
-# ── Pool MySQL — hudn_pys ─────────────────────────────────────────────────────
+# ── Pool MySQL — hudn_pys_dev ─────────────────────────────────────────────────────
 
 async def get_pool_app():
     global _pool_app
@@ -120,7 +120,7 @@ async def get_pool_app():
 # ── Inicialización de tablas ──────────────────────────────────────────────────
 
 async def init_db():
-    """Crea todas las tablas de la aplicación en hudn_pys si no existen."""
+    """Crea todas las tablas de la aplicación en hudn_pys_dev si no existen."""
     pool = await get_pool_app()
     async with pool.acquire() as conn:
         async with conn.cursor() as cur:
